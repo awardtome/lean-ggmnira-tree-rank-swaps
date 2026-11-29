@@ -1,6 +1,21 @@
-# 证明 03：GGMNIRA 全网第一可在任意指定位置反复换位
+# Rank Reversals in Gaussian Network Perturbation on Trees（树形高斯网络虚拟扰动的排名反转）
 
 **Zuan Fan (范祖桉), Hainan Normal University (海南师范大学)**
+
+## Result at a glance（成果概览）
+
+- **Mathematical statement:** A positive weighted tree realizes prescribed exchanges of the globally highest model-based joint KL perturbation score under common partial-correlation attenuation and joint restandardization.
+- **Proof idea:** Use the diagonal of the resolvent of the attenuated weighted adjacency and construct two dominating centers with a prescribed difference. The package explains separately how this quantity maps to KL and predictability.
+- **Formal scope:** `GGMNIRA.prescribedTreeGGMNIRA` and `strict_switch_sign` verify the construction and strict order change. This is not a real intervention result; the full general sharpness argument includes a separate cofactor step.
+
+## Files and reproducibility（源文件与复现）
+
+- **Lean source:** [GGMNIRAAlgebra.lean](GGMNIRAAlgebra.lean), [GGMNIRADominance.lean](GGMNIRADominance.lean), [GGMNIRAModel.lean](GGMNIRAModel.lean), [GGMNIRANormalize.lean](GGMNIRANormalize.lean), [GGMNIRAPoles.lean](GGMNIRAPoles.lean), [GGMNIRAPositive.lean](GGMNIRAPositive.lean), [GGMNIRASchur.lean](GGMNIRASchur.lean), [GGMNIRASensitivity.lean](GGMNIRASensitivity.lean), [GGMNIRATheorem.lean](GGMNIRATheorem.lean), [GGMNIRATopPair.lean](GGMNIRATopPair.lean), [GGMNIRATree.lean](GGMNIRATree.lean), [GGMNIRAWeights.lean](GGMNIRAWeights.lean).
+- **Archived Lean output:** [verification.txt](verification.txt).
+- **Toolchain:** Lean 4.24.0 and mathlib commit `f897ebcf72cd16f89ab4577d0c826cd14afaafc7`. See the reproduction instructions below for the exact command; optional computer searches and simulations are not premises of the Lean proof.
+- **Integrity:** Run `sha256sum -c SHA256SUMS` to verify this copy. No claim of publication priority is made. Related literature and proof limitations appear in the detailed notes below.
+
+## Full mathematical notes（完整数学说明）
 
 ## 命题与验证范围
 
